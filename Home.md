@@ -1,1 +1,1 @@
-Welcome to the google-chrome-bookmarks-manager wiki!
+Welcome to the Google Chrome Bookmarks Manager wiki!
